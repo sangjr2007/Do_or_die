@@ -444,6 +444,810 @@ table,table td,table th,
   .hero-accent-text,.hero-glow-orb{animation:none!important}
 }
 </style>
+<style id="crypto-modern-redesign">
+body{background:#0b1614!important}
+header > div:first-child{display:none!important}
+#mainNavSurface{
+  height:72px;
+  border-bottom:1px solid rgba(220,255,150,.05)!important;
+  background:#0d1a18!important;
+  backdrop-filter:blur(16px);
+}
+#mainNavSurface nav{height:72px;color:#f3f7f5}
+#mainNavSurface nav > a span:first-child{
+  border-radius:10px;
+  background:linear-gradient(135deg,#c8ff45,#86b82b)!important;
+  color:#0d1a18!important;
+  box-shadow:0 0 24px rgba(200,255,69,.12);
+}
+#mainNavSurface nav > a span:last-child span:first-child{color:#d5ff55!important}
+#mainNavSurface nav > a span:last-child span:last-child{color:rgba(235,243,239,.52)!important}
+#navLinks button,#navLinks .nav-link{color:rgba(235,243,239,.72)!important}
+#navLinks button:hover{background:rgba(200,255,69,.08)!important;color:#d5ff55!important}
+#alertBell{color:#edf5f1!important}
+#alertBell:hover{background:rgba(255,255,255,.08)!important}
+#mobileMenu{background:#0d1a18!important;border-color:rgba(255,255,255,.08)!important}
+#home > div:first-child{display:none!important}
+#top{
+  min-height:590px;
+  background:
+    radial-gradient(circle at 78% 42%,rgba(200,255,69,.075),transparent 18%),
+    radial-gradient(circle at 88% 10%,rgba(103,152,95,.12),transparent 28%),
+    linear-gradient(135deg,#10201d 0%,#0c1816 62%,#091311 100%)!important;
+}
+#top:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background-image:
+    linear-gradient(rgba(220,255,180,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(220,255,180,.035) 1px,transparent 1px);
+  background-size:74px 74px;
+  mask-image:linear-gradient(90deg,transparent 38%,#000 100%);
+}
+#top > .relative{max-width:1180px;min-height:590px}
+#top .hero-grid-overlay,#top .hero-glow-orb{display:none}
+.modern-hero-badge{
+  color:rgba(237,245,241,.66)!important;
+  border:1px solid rgba(255,255,255,.08);
+  background:rgba(255,255,255,.035)!important;
+  font-size:.72rem!important;
+  letter-spacing:.16em!important;
+  padding:.55rem 1rem!important;
+  border-radius:999px;
+}
+.modern-hero-title{
+  max-width:760px;
+  color:#f0f4f2!important;
+  font-size:clamp(3.1rem,5.2vw,5.5rem)!important;
+  line-height:1.01!important;
+  letter-spacing:-.055em!important;
+  text-wrap:balance;
+}
+.modern-hero-title .hero-accent-text{
+  background:linear-gradient(90deg,#d8ff62,#f2ffac)!important;
+  -webkit-background-clip:text!important;
+  background-clip:text!important;
+  color:transparent!important;
+}
+.modern-hero-copy{max-width:590px;color:rgba(224,235,229,.58)!important;font-size:1.02rem!important}
+.modern-cta{
+  border-radius:11px!important;
+  background:#d1ff4d!important;
+  color:#111a12!important;
+  border:0!important;
+  box-shadow:0 14px 34px rgba(178,255,45,.12)!important;
+  padding:.9rem 1.25rem!important;
+}
+.modern-cta:hover{background:#defb78!important}
+.modern-secondary{
+  border-radius:11px!important;
+  border:1px solid rgba(255,255,255,.11)!important;
+  color:rgba(245,248,246,.82)!important;
+  padding:.9rem 1.25rem!important;
+}
+.modern-social{display:flex;align-items:center;gap:1.1rem;margin-top:2.1rem}
+.modern-social-faces{display:flex}
+.modern-social-faces span{
+  width:38px;height:38px;margin-left:-8px;
+  border:2px solid #0d1a18;border-radius:50%;
+  display:grid;place-items:center;
+  background:linear-gradient(135deg,#f1c4a3,#9a4f38);
+  color:#fff;font-size:.68rem;font-weight:800;
+}
+.modern-social-faces span:first-child{margin-left:0;background:linear-gradient(135deg,#83a8db,#426b8f)}
+.modern-social-faces span:nth-child(2){background:linear-gradient(135deg,#e8b06a,#9d5c24)}
+.modern-social-faces span:nth-child(3){background:linear-gradient(135deg,#d8b6d2,#735076)}
+.modern-social-faces span:nth-child(4){background:linear-gradient(135deg,#91d9b8,#377a63)}
+.modern-social strong{display:block;color:#f3f6f4;font-size:1.02rem}
+.modern-social small{display:block;color:rgba(228,238,233,.42);margin-top:.12rem}
+.modern-arrow{
+  width:52px;height:52px;margin-left:.2rem;
+  border:1px solid rgba(210,255,77,.58);border-radius:50%;
+  display:grid;place-items:center;
+  background:linear-gradient(135deg,#b4df58,#dffb75);
+  color:#162116!important;
+  box-shadow:0 0 28px rgba(210,255,77,.12);
+}
+.phone-visual{position:relative;height:500px;perspective:1000px}
+.orbit-ring{
+  position:absolute;width:430px;height:430px;left:50%;top:50%;
+  border:1.5px solid rgba(203,255,74,.42);border-radius:50%;
+  transform:translate(-50%,-50%) rotate(-16deg);
+}
+.orbit-ring:before,.orbit-ring:after{
+  content:"";position:absolute;width:7px;height:7px;border-radius:50%;
+  background:#cfff50;box-shadow:0 0 16px #cfff50;
+}
+.orbit-ring:before{left:46px;top:82px}.orbit-ring:after{right:42px;bottom:70px}
+.phone-card{
+  position:absolute;border:1px solid rgba(231,255,224,.14);
+  background:linear-gradient(145deg,#1a2926,#101917);
+  box-shadow:0 28px 55px rgba(0,0,0,.42);
+  overflow:hidden;
+  border-radius:28px;
+}
+.phone-main{width:220px;height:430px;right:98px;top:20px;transform:rotate(5deg);padding:18px}
+.phone-side{width:170px;height:300px;right:-12px;bottom:2px;transform:rotate(-7deg);padding:14px}
+.phone-status{display:flex;align-items:center;justify-content:space-between;color:rgba(255,255,255,.68);font-size:.58rem}
+.phone-avatar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;margin:22px auto 8px;background:linear-gradient(135deg,#dafb63,#80984a);color:#182014}
+.phone-name{text-align:center;color:#fff;font-size:.72rem;font-weight:700}
+.phone-value{text-align:center;color:#fff;font-size:1.28rem;font-weight:800;margin-top:12px}
+.phone-tabs{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:14px}
+.phone-tabs span{padding:7px;border-radius:7px;text-align:center;font-size:.58rem;color:rgba(255,255,255,.54);background:rgba(255,255,255,.04)}
+.phone-tabs span:first-child{background:#d1ff4d;color:#172014}
+.phone-chart{height:118px;margin-top:14px;border-radius:12px;position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(209,255,77,.06),transparent)}
+.phone-chart svg{position:absolute;inset:22px 6px 8px;width:calc(100% - 12px);height:80px}
+.phone-side h4{color:#fff;text-align:center;font-size:.95rem;line-height:1.25;margin:40px 12px 10px}
+.phone-side .mini-chart{height:75px;border-radius:10px;margin-top:14px;background:linear-gradient(160deg,rgba(209,255,77,.14),rgba(90,128,89,.08))}
+.phone-side button{width:100%;margin-top:12px;border:0;border-radius:999px;padding:.65rem;background:#d1ff4d;color:#172014;font-size:.68rem;font-weight:800}
+#kpiGrid{display:none!important}
+#problemSolution{
+  background:#0b1614!important;
+  border-top:1px solid rgba(255,255,255,.035);
+  border-bottom:1px solid rgba(255,255,255,.035);
+  padding-top:96px!important;padding-bottom:92px!important;
+}
+#problemSolution header{text-align:left!important;max-width:1180px!important}
+#problemSolution header span{display:none!important}
+#problemSolution h2{
+  max-width:760px;
+  color:#edf3ef!important;
+  font-size:clamp(2.25rem,4vw,3.7rem)!important;
+  line-height:1.12!important;
+}
+#problemSolution h2::first-line{color:#d2ff55}
+#problemSolution #problemCards{max-width:1180px;margin:48px auto 0!important;grid-template-columns:repeat(3,1fr)}
+#problemCards article{
+  min-height:250px!important;
+  border:1px solid rgba(199,222,210,.12)!important;
+  background:rgba(18,35,31,.62)!important;
+  border-radius:16px!important;
+  padding:26px!important;
+}
+#problemCards article:nth-child(2){
+  background:#d1ff4d!important;
+  border-color:#d1ff4d!important;
+  color:#1a261b!important;
+  transform:translateY(-12px);
+}
+#problemCards article h3,#problemCards article p,#problemCards article span{color:inherit!important}
+#problemCards article h3{margin-top:30px!important;font-size:1.05rem!important}
+#problemCards article p{color:rgba(226,238,231,.68)!important}
+#problemCards article:nth-child(2) p{color:rgba(24,38,26,.72)!important}
+#problemCards article > span:first-of-type{background:rgba(255,255,255,.05)!important;color:#d4ff54!important}
+#problemCards article:nth-child(2) > span:first-of-type{background:rgba(20,40,25,.1)!important;color:#1a261b!important}
+#problemCards article > span:last-of-type{display:none!important}
+#problemCards article > span.absolute{display:none!important}
+@media(max-width:1023px){
+  .phone-visual{height:430px;margin-top:-20px}
+  .phone-main{right:calc(50% - 145px)}
+  .phone-side{right:calc(50% - 260px)}
+  .orbit-ring{width:390px;height:390px}
+}
+@media(max-width:767px){
+  #mainNavSurface nav{height:64px}
+  #mainNavSurface{height:64px}
+  #top{min-height:auto}
+  #top > .relative{min-height:auto;padding-top:54px;padding-bottom:40px}
+  .modern-hero-title{font-size:clamp(2.65rem,12vw,4rem)!important}
+  .modern-social{margin-top:1.5rem}
+  .phone-visual{height:390px;transform:scale(.82);transform-origin:center top;width:520px;left:50%;margin-left:-260px;margin-top:10px}
+  .phone-main{right:calc(50% - 128px)}
+  .phone-side{right:calc(50% - 240px)}
+  #problemSolution{padding-top:70px!important;padding-bottom:70px!important}
+  #problemSolution h2{font-size:2.15rem!important}
+  #problemSolution #problemCards{grid-template-columns:1fr!important}
+  #problemCards article:nth-child(2){transform:none}
+}
+</style>
+<style id="global-modern-dark-theme">
+:root{
+  --theme-bg:#0a1513;
+  --theme-panel:#101e1b;
+  --theme-panel-2:#142520;
+  --theme-border:rgba(205,255,150,.11);
+  --theme-text:#edf4f0;
+  --theme-muted:rgba(228,238,233,.62);
+  --theme-lime:#ceff50;
+  --theme-lime-soft:#a8cf43;
+}
+
+body{
+  background:var(--theme-bg)!important;
+  color:var(--theme-text)!important;
+  background-image:
+    linear-gradient(rgba(205,255,150,.018) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(205,255,150,.018) 1px,transparent 1px)!important;
+  background-size:74px 74px!important;
+}
+
+body > header,
+#mainNavSurface,
+#mobileAppNav,
+#mobileMenu{
+  background:#0d1a18!important;
+}
+
+#mainNavSurface{
+  border-bottom:1px solid var(--theme-border)!important;
+  box-shadow:0 8px 28px rgba(0,0,0,.16)!important;
+}
+#mainNavSurface.is-scrolled{
+  background:rgba(13,26,24,.96)!important;
+  backdrop-filter:blur(16px)!important;
+  box-shadow:0 10px 30px rgba(0,0,0,.22)!important;
+}
+
+#mainNavSurface nav > a > span:first-child{
+  background:#1f3b32!important;
+  color:#ceff50!important;
+  border:1px solid rgba(206,255,80,.18)!important;
+  box-shadow:none!important;
+}
+#mainNavSurface nav > a > span:last-child{
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+}
+#mainNavSurface nav > a > span:last-child > span:first-child{
+  color:#f1f5f2!important;
+  -webkit-text-fill-color:#f1f5f2!important;
+  background:none!important;
+  text-shadow:none!important;
+}
+#mainNavSurface nav > a > span:last-child > span:last-child{
+  color:#9bc2ad!important;
+  -webkit-text-fill-color:#9bc2ad!important;
+}
+
+[data-page]{
+  background:var(--theme-bg)!important;
+  color:var(--theme-text)!important;
+  background-image:
+    linear-gradient(rgba(205,255,150,.016) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(205,255,150,.016) 1px,transparent 1px)!important;
+  background-size:72px 72px!important;
+  background-position:center top!important;
+}
+#home{
+  background-image:none!important;
+}
+
+footer{
+  background:#091310!important;
+  border-top:1px solid var(--theme-border)!important;
+}
+
+[data-page] h1,
+[data-page] h2,
+[data-page] h3,
+[data-page] h4,
+[data-page] strong,
+[data-page] b,
+[data-page] label,
+.page-hero h1,
+.page-hero h2,
+.page-hero h3{
+  color:var(--theme-text)!important;
+}
+[data-page] p,
+[data-page] li,
+[data-page] dd,
+[data-page] dt,
+[data-page] label,
+[data-page] small,
+[data-page] caption,
+[data-page] figcaption{
+  color:var(--theme-muted)!important;
+}
+[data-page] .text-forest,
+[data-page] .text-slate-900,
+[data-page] .text-slate-800,
+[data-page] .text-slate-700,
+[data-page] .text-slate-600,
+[data-page] .text-slate-500,
+[data-page] .text-slate-400,
+[data-page] .text-emerald-950,
+[data-page] .text-emerald-900,
+[data-page] .text-emerald-800,
+[data-page] .text-emerald-700{
+  color:var(--theme-text)!important;
+}
+
+[data-page] .bg-white,
+[data-page] .bg-sage,
+[data-page] .bg-emerald-50,
+[data-page] .bg-emerald-100,
+[data-page] .bg-slate-50,
+[data-page] .bg-slate-100,
+[data-page] .bg-\[\#F4F8F6\],
+[data-page] .bg-\[\#F4F8F6\]\/\.\.{
+  background-color:var(--theme-panel)!important;
+  color:var(--theme-text)!important;
+}
+[data-page] article,
+[data-page] aside,
+[data-page] [class*="rounded-"][class*="border"]{
+  border-color:var(--theme-border)!important;
+}
+[data-page] .bg-emerald-700,
+[data-page] .bg-emerald-800,
+[data-page] .bg-\[\#133A2A\],
+[data-page] .bg-emerald-950{
+  background-color:#152822!important;
+  color:var(--theme-text)!important;
+}
+[data-page] .bg-amber-50,
+[data-page] .bg-amber-100,
+[data-page] .bg-amber-400\/10,
+[data-page] .bg-amber-400\/15{
+  background-color:rgba(206,255,80,.095)!important;
+  color:var(--theme-lime)!important;
+}
+[data-page] .text-amber,
+[data-page] .text-amber-300,
+[data-page] .text-amber-400,
+[data-page] .text-amber-500,
+[data-page] .text-amber-600,
+[data-page] .text-amber-700,
+[data-page] .text-amber-800,
+[data-page] .text-amber-900,
+[data-page] .text-emerald-100,
+[data-page] .text-emerald-200,
+[data-page] .text-emerald-300,
+[data-page] .text-emerald-400,
+[data-page] .text-emerald-500,
+[data-page] .text-emerald-600{
+  color:var(--theme-lime)!important;
+}
+
+[data-page] input,
+[data-page] select,
+[data-page] textarea,
+[data-page] input::placeholder,
+[data-page] textarea::placeholder{
+  background-color:#0c1715!important;
+  border-color:rgba(205,255,150,.16)!important;
+  color:var(--theme-text)!important;
+}
+[data-page] input::placeholder,
+[data-page] textarea::placeholder{
+  color:rgba(228,238,233,.38)!important;
+}
+
+[data-page] button,
+[data-page] a{
+  transition:background-color .22s ease,border-color .22s ease,color .22s ease,transform .22s ease,box-shadow .22s ease;
+}
+[data-page] .bg-amber-500,
+[data-page] .bg-amber-600,
+[data-page] .bg-emerald-700,
+[data-page] .bg-emerald-600{
+  background:var(--theme-lime)!important;
+  color:#172019!important;
+  border-color:var(--theme-lime)!important;
+  box-shadow:0 12px 28px rgba(206,255,80,.08)!important;
+}
+[data-page] .bg-amber-500:hover,
+[data-page] .bg-amber-600:hover,
+[data-page] .bg-emerald-700:hover,
+[data-page] .bg-emerald-600:hover{
+  background:#ddff7b!important;
+  color:#172019!important;
+}
+
+.nav-dropdown-panel{
+  background:var(--theme-panel)!important;
+  border-color:var(--theme-border)!important;
+  box-shadow:0 18px 44px rgba(0,0,0,.38)!important;
+}
+.nav-dropdown-panel .dropdown-item,
+.nav-dropdown-panel span,
+.nav-dropdown-panel p{
+  color:var(--theme-text)!important;
+}
+.nav-dropdown-panel .dropdown-item:hover{
+  background:rgba(206,255,80,.08)!important;
+}
+
+.page-hero,
+.traceability-hero{
+  background:
+    radial-gradient(circle at 82% 30%,rgba(206,255,80,.09),transparent 24%),
+    linear-gradient(135deg,#10201d,#0a1513 78%)!important;
+  border:1px solid var(--theme-border);
+  box-shadow:0 22px 48px rgba(0,0,0,.16);
+}
+.page-hero h1,
+.page-hero p,
+.traceability-hero h1,
+.traceability-hero p{
+  color:var(--theme-text)!important;
+}
+.page-hero-primary{
+  background:var(--theme-lime)!important;
+  color:#172019!important;
+  border-radius:10px!important;
+}
+.page-hero-secondary{
+  border-radius:10px!important;
+  border-color:var(--theme-border)!important;
+}
+.page-hero-point,
+.hero-glass-chip,
+.page-hero-eyebrow{
+  background:rgba(255,255,255,.045)!important;
+  border-color:var(--theme-border)!important;
+}
+
+.market-price-table,
+.telemetry-table{
+  background:var(--theme-panel)!important;
+  color:var(--theme-text)!important;
+}
+.market-price-table th,
+.telemetry-table th{
+  background:#152822!important;
+  color:var(--theme-text)!important;
+  border-color:var(--theme-border)!important;
+}
+.market-price-table td,
+.telemetry-table td,
+.market-price-table tr,
+.telemetry-table tr{
+  border-color:var(--theme-border)!important;
+  color:var(--theme-text)!important;
+}
+.market-price-table tbody tr:nth-child(even),
+.telemetry-table tbody tr:nth-child(even){
+  background:#12201d!important;
+}
+
+.radar-map-shell,
+.telemetry-panel,
+.glass{
+  border-color:var(--theme-border)!important;
+  background:rgba(16,30,27,.86)!important;
+  backdrop-filter:blur(14px);
+  box-shadow:0 18px 44px rgba(0,0,0,.18)!important;
+}
+
+#scrollProgress{
+  background:linear-gradient(90deg,var(--theme-lime-soft),var(--theme-lime))!important;
+  height:3px!important;
+}
+
+::-webkit-scrollbar-track{
+  background:#0a1513;
+}
+::-webkit-scrollbar-thumb{
+  background:#2e4b40;
+  border:2px solid #0a1513;
+}
+
+@media(max-width:767px){
+  [data-page]{background-size:48px 48px!important}
+  .page-hero{border-radius:22px!important}
+  [data-page] table{
+    border-radius:14px;
+  }
+}
+</style>
+<style id="reference-navy-lime-theme">
+:root{
+  --theme-bg:#0b1428;
+  --theme-panel:#101c31;
+  --theme-panel-2:#111f35;
+  --theme-border:rgba(155,178,213,.18);
+  --theme-text:#f1f4f8;
+  --theme-muted:#9aa5b7;
+  --theme-lime:#c9ef55;
+}
+
+body,
+#home,
+[data-page],
+[data-page].bg-sage,
+[data-page].bg-\[\#F4F8F6\]{
+  background-color:var(--theme-bg)!important;
+  color:var(--theme-text)!important;
+  background-image:
+    linear-gradient(rgba(128,158,205,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(128,158,205,.045) 1px,transparent 1px)!important;
+  background-size:74px 74px!important;
+  background-position:center top!important;
+}
+#home{
+  background-image:none!important;
+}
+
+body > header,
+#mainNavSurface,
+#mobileMenu,
+#mobileAppNav,
+footer{
+  background:#0b1428!important;
+}
+body > header{
+  border-bottom:1px solid rgba(164,188,224,.08)!important;
+}
+#mainNavSurface{
+  height:72px!important;
+  border-bottom:1px solid rgba(164,188,224,.08)!important;
+  box-shadow:none!important;
+}
+#mainNavSurface nav{
+  height:72px!important;
+  color:var(--theme-text)!important;
+}
+#mainNavSurface.is-scrolled{
+  background:rgba(11,20,40,.96)!important;
+  border-bottom:1px solid var(--theme-border)!important;
+  backdrop-filter:blur(14px)!important;
+  box-shadow:0 8px 28px rgba(3,8,18,.24)!important;
+}
+
+#mainNavSurface nav > a > span:first-child{
+  width:38px!important;
+  height:38px!important;
+  border-radius:9px!important;
+  background:transparent!important;
+  color:var(--theme-lime)!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+#mainNavSurface nav > a > span:last-child > span:first-child{
+  color:var(--theme-lime)!important;
+  -webkit-text-fill-color:var(--theme-lime)!important;
+  font-weight:800!important;
+  letter-spacing:.02em!important;
+}
+#mainNavSurface nav > a > span:last-child > span:last-child{display:none!important}
+#navLinks button,
+#navLinks .nav-link{
+  color:#8797af!important;
+  font-size:.82rem!important;
+  font-weight:600!important;
+}
+#navLinks button:hover,
+#navLinks button[aria-expanded="true"]{
+  background:rgba(201,239,85,.07)!important;
+  color:var(--theme-lime)!important;
+}
+#alertBell{color:#ccd5e4!important}
+
+#top,
+#problemSolution,
+#evidence,
+#roadmap,
+.traceability-hero,
+.page-hero{
+  background:
+    radial-gradient(700px 320px at 82% 18%,rgba(75,105,151,.16),transparent 58%),
+    linear-gradient(135deg,#111d33 0%,#0b1428 68%,#091120 100%)!important;
+  border-color:var(--theme-border)!important;
+}
+#top:before{opacity:.38}
+#top .modern-hero-badge,
+.page-hero-eyebrow,
+.hero-glass-chip,
+.page-hero-point{
+  background:rgba(255,255,255,.035)!important;
+  border-color:rgba(167,189,221,.13)!important;
+  color:#aebbd0!important;
+}
+.modern-hero-title,
+.page-hero h1,
+.traceability-hero h1,
+[data-page] h1,
+[data-page] h2,
+[data-page] h3,
+[data-page] h4,
+[data-page] strong,
+[data-page] b,
+[data-page] label{
+  color:var(--theme-text)!important;
+}
+.modern-hero-title .hero-accent-text,
+[data-page] .text-amber,
+[data-page] .text-amber-300,
+[data-page] .text-amber-400,
+[data-page] .text-amber-500,
+[data-page] .text-amber-600,
+[data-page] .text-amber-700,
+[data-page] .text-amber-800,
+[data-page] .text-emerald-100,
+[data-page] .text-emerald-200,
+[data-page] .text-emerald-300,
+[data-page] .text-emerald-400,
+[data-page] .text-emerald-500,
+[data-page] .text-emerald-600,
+[data-page] .text-emerald-700,
+[data-page] .text-emerald-800,
+[data-page] .text-emerald-900,
+[data-page] .text-emerald-950,
+[data-page] .text-forest,
+[data-page] .text-slate-900,
+[data-page] .text-slate-800,
+[data-page] .text-slate-700,
+[data-page] .text-slate-600,
+[data-page] .text-slate-500,
+[data-page] .text-slate-400,
+[data-page] .text-sky-700,
+[data-page] .text-sky-800,
+[data-page] .text-sky-900{
+  color:var(--theme-text)!important;
+}
+.modern-hero-copy,
+.page-hero p,
+.traceability-hero p,
+[data-page] p,
+[data-page] li,
+[data-page] small,
+[data-page] caption,
+[data-page] figcaption,
+[data-page] label{
+  color:var(--theme-muted)!important;
+}
+
+[data-page] article,
+[data-page] aside,
+[data-page] [class*="rounded-"][class*="border"]{
+  border-color:var(--theme-border)!important;
+}
+[data-page] .bg-white,
+[data-page] .bg-sage,
+[data-page] .bg-slate-50,
+[data-page] .bg-slate-100,
+[data-page] .bg-emerald-50,
+[data-page] .bg-emerald-100,
+[data-page] .bg-\[\#F4F8F6\]{
+  background-color:var(--theme-panel)!important;
+  color:var(--theme-text)!important;
+}
+[data-page] .bg-\[\#133A2A\],
+[data-page] .bg-\[\#0b2519\],
+[data-page] .bg-emerald-950,
+[data-page] .bg-slate-900{
+  background-color:#0c1730!important;
+  color:var(--theme-text)!important;
+}
+[data-page] .bg-amber-50,
+[data-page] .bg-amber-100,
+[data-page] .bg-amber-400\/10,
+[data-page] .bg-amber-400\/15,
+[data-page] .bg-sky-50,
+[data-page] .bg-sky-100,
+[data-page] .bg-slate-100,
+[data-page] .bg-emerald-100,
+[data-page] .bg-emerald-50{
+  background-color:#16243b!important;
+  color:var(--theme-text)!important;
+}
+
+[data-page] input,
+[data-page] select,
+[data-page] textarea{
+  background:#0d1730!important;
+  border-color:rgba(155,178,213,.20)!important;
+  color:var(--theme-text)!important;
+}
+[data-page] input::placeholder,
+[data-page] textarea::placeholder{color:#73829a!important}
+
+.modern-cta,
+.modern-secondary,
+.page-hero-primary,
+[data-page] .bg-amber-500,
+[data-page] .bg-amber-600,
+[data-page] .bg-emerald-600,
+[data-page] .bg-emerald-700,
+[data-page] .bg-emerald-800{
+  background:var(--theme-lime)!important;
+  color:#0d1524!important;
+  border-color:var(--theme-lime)!important;
+  border-radius:9px!important;
+  box-shadow:0 10px 26px rgba(201,239,85,.10)!important;
+}
+.modern-secondary,
+[data-page] .border-emerald-700,
+[data-page] .border-slate-200,
+[data-page] .border-slate-300,
+[data-page] .border-emerald-100,
+[data-page] .border-emerald-200{
+  background:transparent!important;
+  color:#b1bdd0!important;
+  border-color:rgba(155,178,213,.18)!important;
+  box-shadow:none!important;
+}
+.modern-cta:hover,
+.page-hero-primary:hover,
+[data-page] .bg-amber-500:hover,
+[data-page] .bg-amber-600:hover,
+[data-page] .bg-emerald-600:hover,
+[data-page] .bg-emerald-700:hover,
+[data-page] .bg-emerald-800:hover{
+  background:#dcf78a!important;
+  color:#0d1524!important;
+}
+
+#problemSolution h2,
+#problemSolution h2::first-line{
+  color:var(--theme-text)!important;
+  -webkit-text-fill-color:var(--theme-text)!important;
+}
+#problemCards article,
+#problemCards article:nth-child(2){
+  background:var(--theme-panel)!important;
+  border:1px solid var(--theme-border)!important;
+  color:var(--theme-text)!important;
+  transform:none!important;
+}
+#problemCards article:nth-child(2){
+  background:#c9ef55!important;
+  border-color:#c9ef55!important;
+  color:#0d1524!important;
+}
+#problemCards article:nth-child(2) h3,
+#problemCards article:nth-child(2) p{
+  color:#0d1524!important;
+}
+
+.page-hero,
+.traceability-hero{
+  background:
+    radial-gradient(520px 300px at 80% 20%,rgba(201,239,85,.075),transparent 58%),
+    linear-gradient(135deg,#111d33,#0b1428 78%)!important;
+  border:1px solid var(--theme-border)!important;
+  box-shadow:0 22px 48px rgba(3,8,18,.18)!important;
+}
+.phone-main,
+.phone-side,
+.radar-map-shell,
+.telemetry-panel,
+.glass,
+.nav-dropdown-panel,
+.market-price-table,
+.telemetry-table{
+  background:var(--theme-panel)!important;
+  border-color:var(--theme-border)!important;
+  box-shadow:0 18px 44px rgba(3,8,18,.22)!important;
+}
+.phone-tabs span{background:rgba(255,255,255,.05)!important;color:#7f8da3!important}
+.phone-tabs span:first-child{background:var(--theme-lime)!important;color:#0d1524!important}
+.phone-chart{background:linear-gradient(180deg,rgba(201,239,85,.06),transparent)!important}
+.orbit-ring{border-color:rgba(201,239,85,.38)!important}
+
+.market-price-table th,
+.telemetry-table th{
+  background:#111f35!important;
+  color:var(--theme-text)!important;
+  border-color:var(--theme-border)!important;
+}
+.market-price-table td,
+.telemetry-table td,
+.market-price-table tr,
+.telemetry-table tr{
+  border-color:var(--theme-border)!important;
+  color:var(--theme-text)!important;
+}
+.market-price-table tbody tr:nth-child(even),
+.telemetry-table tbody tr:nth-child(even){background:#0e1a2e!important}
+
+.nav-dropdown-panel .dropdown-item:hover{background:rgba(201,239,85,.07)!important}
+.nav-dropdown-panel span,
+.nav-dropdown-panel p{color:var(--theme-text)!important}
+
+footer{
+  background:#09111f!important;
+  border-top:1px solid rgba(155,178,213,.12)!important;
+}
+#scrollProgress{background:linear-gradient(90deg,#9bbb44,var(--theme-lime))!important}
+::-webkit-scrollbar-track{background:#0b1428}
+::-webkit-scrollbar-thumb{background:#263956;border:2px solid #0b1428}
+</style>
 </head>
 <body class="bg-white text-slate-800 antialiased pb-36 md:pb-28">
 
@@ -453,7 +1257,7 @@ table,table td,table th,
     <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
       <div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-green-400 dot-live"></span><span>Hệ thống: Trực tuyến • Vệ tinh Sentinel-2 &amp; 42 Trạm IoT</span><span id="telemetry" class="hidden md:inline text-white/50">• Độ trễ -- ms</span></div>
       <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
-        <button type="button" onclick="openInvestorDrawer()" class="rounded-full border border-white/15 px-3 py-1.5 text-[11px] font-semibold text-white/75 transition hover:border-amber-400 hover:text-white">Góc Nhà đầu tư</button>
+        <button type="button" onclick="navigateTo('investor-dossier')" class="rounded-full border border-white/15 px-3 py-1.5 text-[11px] font-semibold text-white/75 transition hover:border-amber-400 hover:text-white">Hồ sơ Gọi vốn</button>
         <button id="liteSwitch" type="button" role="switch" aria-checked="false" onclick="toggleLiteMode()" class="flex items-center gap-2 hover:text-white"><i data-lucide="signal-medium" class="w-4 h-4"></i><span>Chế độ Mạng yếu (Low-4G)</span><span class="sw"><i></i></span></button>
         <span id="cacheStatus" class="flex items-center gap-1.5"><i data-lucide="database" class="w-4 h-4"></i><span>Bộ nhớ đệm ngoại tuyến: --</span></span>
       </div>
@@ -496,28 +1300,45 @@ table,table td,table th,
 </div>
 <section id="top" class="hero-bg text-white py-16 md:py-24 relative overflow-hidden">
   <div class="hero-grid-overlay"></div><div class="hero-glow-orb"></div>
-  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-5 gap-10 items-center">
-    <div class="lg:col-span-3">
-      <span class="inline-flex items-center gap-2 text-[11px] sm:text-xs font-semibold tracking-wider glass text-amber px-4 py-2 rounded-full"><span class="w-2 h-2 rounded-full bg-amber dot-live"></span>NÔNG NGHIỆP SỐ &amp; BẢO HIỂM SỐ • HỆ SINH THÁI AGRIPULSE</span>
-      <h1 class="mt-5 text-3xl sm:text-5xl font-extrabold leading-tight tracking-tight">Nhịp đập dữ liệu cho <span class="hero-accent-text">mùa vụ an toàn</span> và nông nghiệp bền vững</h1>
-      <p class="mt-5 text-base sm:text-lg text-white/85 leading-relaxed max-w-2xl">AI vi khí hậu chính xác tới từng tọa độ vườn, bảo hiểm thời tiết tham số tự động giải ngân trong 48 giờ mà không cần giám định tại ruộng, cùng trợ lý giọng nói tiếng Việt giúp bà con canh tác ít thuốc hơn, bảo vệ đất và nguồn nước.</p>
-      <span tabindex="0" title="Nguồn/Giả định: thời hạn 48 giờ là mục tiêu theo quy trình demo; phụ thuộc hợp đồng bảo hiểm được phát hành và đủ điều kiện chi trả." aria-label="Kế hoạch. Nguồn/Giả định: thời hạn 48 giờ là mục tiêu theo quy trình demo; phụ thuộc hợp đồng bảo hiểm được phát hành và đủ điều kiện chi trả." class="mt-3 inline-flex rounded-full bg-sky-100 px-2.5 py-1 text-[10px] font-bold text-sky-800">Kế hoạch</span>
-      <div id="heroPillars" class="mt-6 flex flex-wrap gap-2"></div>
-      <div class="mt-8 flex flex-col sm:flex-row gap-3">
-        <a href="#radar" class="hero-cta-glow inline-flex items-center justify-center gap-2 bg-amber-600 hover:bg-amber-700 text-white font-semibold px-7 py-3.5 rounded-full"><i data-lucide="radar" class="w-5 h-5"></i> Quét vườn bằng Radar</a>
-        <a href="#voice-ai" class="inline-flex items-center justify-center gap-2 border border-white/30 hover:bg-white/10 font-semibold px-7 py-3.5 rounded-full"><i data-lucide="volume-2" class="w-5 h-5"></i> Hỏi trợ lý giọng nói</a>
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-[1.12fr_.88fr] gap-8 items-center">
+    <div>
+      <span class="modern-hero-badge inline-flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-lime-300 dot-live"></span>AGRI PULSE • NÔNG NGHIỆP THÔNG MINH</span>
+      <h1 class="modern-hero-title mt-6">Dữ liệu vườn <span class="hero-accent-text">chuẩn xác</span><br>cho mùa vụ an toàn.</h1>
+      <p class="modern-hero-copy mt-5">Radar vi khí hậu, trợ lý giọng nói và bảo hiểm tham số giúp nhà nông chủ động trước thời tiết cực đoan — minh bạch từ dữ liệu đến quyền lợi.</p>
+      <div class="mt-7 flex flex-col sm:flex-row gap-3">
+        <a href="#radar" class="modern-cta hero-cta-glow inline-flex items-center justify-center gap-2 font-bold">Khám phá ngay <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+        <a href="#voice-ai" class="modern-secondary inline-flex items-center justify-center gap-2 font-semibold"><i data-lucide="volume-2" class="w-4 h-4"></i> Hỏi trợ lý giọng nói</a>
+      </div>
+      <div class="modern-social">
+        <div class="modern-social-faces" aria-label="Cộng đồng nhà nông"><span>AG</span><span>KL</span><span>CT</span><span>DL</span></div>
+        <div><strong>168K+</strong><small>nhà nông đồng hành</small></div>
+        <a href="#radar" class="modern-arrow" aria-label="Mở Radar"><i data-lucide="arrow-up-right" class="w-5 h-5"></i></a>
       </div>
     </div>
-    <div class="lg:col-span-2 relative">
-      <div class="home-photo group overflow-hidden rounded-2xl border border-white/20 shadow-2xl">
-        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Cánh đồng xanh nhìn từ trên cao" class="h-[360px] w-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');">
-        <div class="fallback-visual hidden flex h-[360px] w-full items-center justify-center"><div class="text-center"><i data-lucide="wheat" class="mx-auto h-16 w-16"></i><p class="mt-3 font-semibold">Mùa vụ xanh, vững tâm canh tác</p></div></div>
+    <div class="phone-visual" aria-label="Mô phỏng bảng điều khiển AgriPulse">
+      <div class="orbit-ring"></div>
+      <div class="phone-card phone-main">
+        <div class="phone-status"><span>9:41</span><span>••• 5G</span></div>
+        <div class="phone-avatar"><i data-lucide="sprout" class="w-5 h-5"></i></div>
+        <div class="phone-name">Vườn Krông Pắc</div>
+        <div class="phone-value">24.8°C</div>
+        <div class="phone-tabs"><span>Cảnh báo</span><span>Dữ liệu</span></div>
+        <div class="phone-chart">
+          <svg viewBox="0 0 180 80" fill="none" aria-hidden="true">
+            <defs><linearGradient id="phoneArea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d1ff4d" stop-opacity=".35"/><stop offset="1" stop-color="#d1ff4d" stop-opacity="0"/></linearGradient></defs>
+            <path d="M4 68C28 58 31 62 48 45C64 29 80 54 98 40C118 24 132 30 176 8V78H4Z" fill="url(#phoneArea)"/>
+            <path d="M4 68C28 58 31 62 48 45C64 29 80 54 98 40C118 24 132 30 176 8" stroke="#d1ff4d" stroke-width="2"/>
+          </svg>
+        </div>
       </div>
-      <div class="glass absolute left-3 right-3 top-3 rounded-xl p-3 text-sm shadow-lg sm:left-5 sm:right-5 sm:top-5"><div class="flex items-center gap-2 font-semibold"><i data-lucide="satellite" class="h-4 w-4 text-amber"></i>Vệ tinh Sentinel-2 • Krông Pắc</div><div class="mt-1 text-xs text-white/75">Ảnh cập nhật theo vùng trồng</div></div>
-      <div class="glass absolute bottom-3 left-3 right-3 rounded-xl p-3 text-sm shadow-lg sm:bottom-5 sm:left-5 sm:right-5"><div class="flex flex-wrap items-center gap-2 font-semibold"><span class="h-2 w-2 rounded-full bg-green-400"></span>Bảo hiểm tham số: Sẵn sàng 48h <span tabindex="0" title="Nguồn/Giả định: mục tiêu mô phỏng; thời hạn thực tế theo hợp đồng được phát hành." aria-label="Kế hoạch. Nguồn/Giả định: mục tiêu mô phỏng; thời hạn thực tế theo hợp đồng được phát hành." class="rounded-full bg-sky-100 px-2 py-1 text-[10px] font-bold text-sky-800">Kế hoạch</span></div></div>
+      <div class="phone-card phone-side">
+        <div class="phone-status"><span>AGRI</span><span>•••</span></div>
+        <h4>Bảo vệ vụ mùa<br>ngay tại vườn.</h4>
+        <div class="mini-chart"></div>
+        <button type="button" onclick="navigateTo('insurance')">Mở bảo hiểm</button>
+      </div>
     </div>
   </div>
-  <div id="kpiGrid" class="max-w-7xl mx-auto px-4 sm:px-6 mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4"></div>
 </section>
 
 <section id="problemSolution" class="bg-white px-4 py-16 sm:px-6 sm:py-20">
@@ -1047,7 +1868,7 @@ table,table td,table th,
 
 <script>
 var APState={lite:false,rate:1,lastText:'',risk:null,voice:null,audio:null,audioToken:0,speaking:false,listening:false,forecast:[],liveWeather:null,telemetryRange:72,telemetrySort:{key:'time',dir:1}};
-var NAV=[['home','Trang chủ'],['radar','Radar vi khí hậu'],['traceability','Truy xuất & Thu mua'],['voice-ai','Giọng nói AI'],['pest-ai','Bác sĩ AI'],['insurance','Bảo hiểm'],['guide','Cẩm nang & Minh bạch'],['carbon-ledger','Tín chỉ carbon'],['pilot','Thí điểm']];
+var NAV=[['home','Trang chủ'],['radar','Radar vi khí hậu'],['traceability','Truy xuất & Thu mua'],['voice-ai','Giọng nói AI'],['pest-ai','Bác sĩ AI'],['insurance','Bảo hiểm'],['guide','Cẩm nang & Minh bạch'],['carbon-ledger','Tín chỉ carbon'],['investor-dossier','Hồ sơ Gọi vốn'],['pilot','Thí điểm']];
 var MOBILE_NAV=[['home','Trang chủ','house'],['radar','Radar','radar'],['traceability','Truy xuất & Thu mua','qr-code'],['voice-ai','Giọng nói','audio-lines'],['pest-ai','Bác sĩ AI','stethoscope'],['insurance','Bảo hiểm','shield-check']];
 var PAGE_ORDER=NAV.map(function(n){return n[0]});
 var PAGE_NAMES=NAV.reduce(function(o,n){o[n[0]]=n[1];return o},{});
@@ -1078,6 +1899,7 @@ function dataStatusBadge(status,note){
   return '<span tabindex="0" title="Nguồn/Giả định: '+escHtml(note)+'" aria-label="'+escHtml(description)+'" class="inline-flex rounded-full px-2.5 py-1 text-[10px] font-bold '+tone+'">'+escHtml(status)+'</span>';
 }
 var PAGE_HERO_CONFIG=[
+  {id:'investor-dossier',icon:'briefcase-business',eyebrow:'Hồ sơ Gọi vốn Seed Round • Nhóm 2 AgriPulse',accent:'amber',title:'Biến rủi ro thời tiết thành dữ liệu minh bạch và quyền lợi chi trả tự động',description:'AgriPulse hợp nhất AgriTech · InsurTech · Tài chính Xanh trên một nền tảng duy nhất, giúp nhà vườn phòng ngừa sớm theo bán kính 1–3 km và tiếp cận bảo hiểm tham số mục tiêu trong 48 giờ.',action:{label:'Trải nghiệm Radar 72h',target:'radar',icon:'radar'},points:[['target','1,5 tỷ VNĐ mục tiêu Seed Round'],['wallet-cards','Chi phí 890.000 ₫/ha/năm'],['chart-no-axes-combined','Mục tiêu 5.000+ hộ năm 1']]},
   {id:'radar',icon:'satellite',eyebrow:'Radar vệ tinh • Bán kính 1–3 km',accent:'emerald',title:'Bảng điều khiển vi khí hậu đa vùng',description:'Chọn vùng trồng và cây trồng để quét dữ liệu vệ tinh, trạm IoT và nhận khuyến nghị canh tác cho 72 giờ tới.',action:{label:'Mở công cụ Radar',target:'radarTools',icon:'scan-line'}},
   {id:'voice-ai',icon:'audio-lines',eyebrow:'Trợ lý giọng nói tiếng Việt',accent:'amber',title:'Hỏi bằng giọng nói, nghe câu trả lời ngay',description:'Bấm câu hỏi mẫu, gõ hoặc nói vào micro. AgriPulse trả lời về canh tác, sâu bệnh, bảo hiểm và tự động đọc to bằng tiếng Việt.',action:{label:'Đặt câu hỏi ngay',target:'voiceTools',icon:'mic'}},
   {id:'pest-ai',icon:'stethoscope',eyebrow:'Bác sĩ cây trồng AI',accent:'emerald',title:'Bác sĩ cây trồng & Phác đồ sinh học VietGAP',description:'Chọn triệu chứng bạn thấy ngoài vườn. AI sẽ đối chiếu với dữ liệu thời tiết và lập phác đồ ưu tiên chế phẩm sinh học, giảm thuốc hóa học.',action:{label:'Chọn triệu chứng',target:'pestPills',icon:'scan-search'}},
@@ -1691,7 +2513,7 @@ function renderStatic(){
   var navGroups=[
     {label:'Trợ lý AI',pages:[['voice-ai','Giọng nói AI Tiếng Việt','mic','Nghe cảnh báo & hỏi đáp rảnh tay'],['pest-ai','Bác sĩ Sâu bệnh AI','stethoscope','Chẩn đoán bệnh & phác đồ VietGAP']]},
     {label:'Dịch vụ & Đầu ra',pages:[['insurance','Bảo hiểm Thời tiết 48h','shield-check','Tính phí & mô phỏng chi trả tự động'],['carbon-ledger','Tín chỉ Carbon Xanh','leaf','Ước tính giảm phát thải & bảng so sánh'],['traceability','Truy xuất & Thu mua','qr-code','Nhật ký vùng trồng QR & bao tiêu']]},
-    {label:'Tìm hiểu & Thí điểm',pages:[['guide','Cẩm nang & Minh bạch','book-open','Cơ chế 48h, hợp đồng mẫu & FAQ'],['pilot','Đăng ký Thí điểm','clipboard-check','Đăng ký tham gia vườn mẫu 50 hộ']]}
+    {label:'Tìm hiểu & Thí điểm',pages:[['guide','Cẩm nang & Minh bạch','book-open','Cơ chế 48h, hợp đồng mẫu & FAQ'],['investor-dossier','Hồ sơ Gọi vốn','briefcase-business','Kinh tế, PESTLE, BMC, rủi ro và Seed Round'],['pilot','Đăng ký Thí điểm','clipboard-check','Đăng ký tham gia vườn mẫu 50 hộ']]}
   ];
   function dropdownMarkup(group){
     var pageIds=group.pages.map(function(page){return page[0]});
@@ -1708,8 +2530,8 @@ function renderStatic(){
   ];
   $('mobileMenu').innerHTML=mobileGroups.map(function(group){return '<section class="py-2"><h2 class="px-3 pb-1 text-[11px] font-bold uppercase tracking-wide text-slate-500">'+group.label+'</h2><div class="grid grid-cols-2 gap-1">'+group.pages.map(function(page){return '<button type="button" data-page-target="'+page[0]+'" data-nav-page="'+page[0]+'" class="flex items-center gap-2 rounded-lg px-3 py-2.5 text-left text-xs hover:bg-sage"><i data-lucide="'+page[2]+'" class="h-4 w-4 shrink-0 text-emerald-700"></i><span class="whitespace-normal">'+page[1]+'</span></button>'}).join('')+'</div></section>'}).join('');
   $('mobileAppNav').innerHTML=MOBILE_NAV.map(function(n){return '<button type="button" data-page-target="'+n[0]+'" data-nav-page="'+n[0]+'" class="flex flex-col items-center justify-center gap-1 min-h-14 py-2 text-[9px] font-semibold text-slate-500 transition-colors"><i data-lucide="'+n[2]+'" class="w-5 h-5"></i><span class="text-center leading-tight">'+n[1]+'</span></button>'}).join('');
-  $('heroPillars').innerHTML=PILLARS.map(function(p){return '<span class="glass inline-flex items-center gap-2 text-xs px-3 py-1.5 rounded-full"><i data-lucide="'+p[0]+'" class="w-4 h-4 text-amber"></i>'+p[1]+'</span>'}).join('');
-  $('kpiGrid').innerHTML=KPI.map(function(k){
+  if($('heroPillars'))$('heroPillars').innerHTML=PILLARS.map(function(p){return '<span class="glass inline-flex items-center gap-2 text-xs px-3 py-1.5 rounded-full"><i data-lucide="'+p[0]+'" class="w-4 h-4 text-amber"></i>'+p[1]+'</span>'}).join('');
+  if($('kpiGrid'))$('kpiGrid').innerHTML=KPI.map(function(k){
     var match=k[1].match(/^(-?)(\d+(?:,\d+)?)(.*)$/),target=Number(match[2].replace(',','.')),decimals=(match[2].split(',')[1]||'').length;
     return '<div class="glass lift rounded-2xl p-5"><div class="flex items-center justify-between gap-2"><i data-lucide="'+k[0]+'" class="w-6 h-6 text-amber"></i>'+dataStatusBadge(k[3],k[4])+'</div><div class="kpi-counter mt-2 text-3xl sm:text-4xl font-extrabold" data-count-to="'+target+'" data-decimals="'+decimals+'" data-prefix="'+match[1]+'" data-suffix="'+match[3]+'">0</div><p class="mt-1 text-xs sm:text-sm text-white/75">'+k[2]+'</p></div>';
   }).join('');
@@ -2348,6 +3170,140 @@ icons();
   </div>
 </div></section>
 
+<section id="investor-dossier" data-page="investor-dossier" class="hidden bg-white py-16 sm:py-20">
+<div class="mx-auto max-w-7xl px-4 sm:px-6">
+  <div data-page-hero="investor-dossier" class="page-hero-mount"></div>
+
+  <div class="mt-8 flex flex-wrap gap-2" aria-label="Điều hướng nhanh hồ sơ gọi vốn">
+    <a href="#investor-pestle" class="rounded-full border border-emerald-200 bg-sage px-3 py-2 text-xs font-bold text-emerald-900 hover:border-amber-500">PESTLE</a>
+    <a href="#investor-market" class="rounded-full border border-emerald-200 bg-sage px-3 py-2 text-xs font-bold text-emerald-900 hover:border-amber-500">Thị trường &amp; Khách hàng</a>
+    <a href="#investor-revenue" class="rounded-full border border-emerald-200 bg-sage px-3 py-2 text-xs font-bold text-emerald-900 hover:border-amber-500">Mô hình doanh thu</a>
+    <a href="#investor-bmc" class="rounded-full border border-emerald-200 bg-sage px-3 py-2 text-xs font-bold text-emerald-900 hover:border-amber-500">BMC 9 khối</a>
+    <a href="#investor-evaluation" class="rounded-full border border-emerald-200 bg-sage px-3 py-2 text-xs font-bold text-emerald-900 hover:border-amber-500">Đánh giá 6 tiêu chí</a>
+    <a href="#investor-risks" class="rounded-full border border-emerald-200 bg-sage px-3 py-2 text-xs font-bold text-emerald-900 hover:border-amber-500">Quản trị rủi ro</a>
+    <a href="#investor-roadmap" class="rounded-full border border-emerald-200 bg-sage px-3 py-2 text-xs font-bold text-emerald-900 hover:border-amber-500">Roadmap &amp; MVP</a>
+    <a href="#investor-funding" class="rounded-full border border-emerald-200 bg-sage px-3 py-2 text-xs font-bold text-emerald-900 hover:border-amber-500">Sử dụng vốn</a>
+  </div>
+
+  <article class="mt-8 rounded-3xl border border-emerald-200 bg-sage p-6 sm:p-8">
+    <span class="rounded-full bg-emerald-100 px-3 py-1.5 text-xs font-bold text-emerald-900">Đề xuất giá trị trực tuyến</span>
+    <blockquote class="mt-4 text-lg font-bold leading-relaxed text-forest sm:text-xl">“Khác với ứng dụng thời tiết báo chung theo tỉnh và bảo hiểm truyền thống chờ giám định 3–6 tháng, AgriPulse cảnh báo vi khí hậu 72 giờ chính xác tới 1–3 km bằng giọng nói tiếng Việt và kết nối bảo hiểm tham số tự động chi trả trong 48 giờ — chi phí chỉ 890.000 ₫/ha/năm (0,59% doanh thu tham chiếu), giúp nhà vườn bảo vệ mùa vụ và giảm 28–30% chi phí thuốc BVTV.”</blockquote>
+  </article>
+
+  <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    <article class="rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm"><span class="rounded-full bg-sky-100 px-2.5 py-1 text-[10px] font-bold text-sky-800">Kế hoạch</span><p class="mt-3 text-xs font-semibold text-slate-500">Mục tiêu Seed Round</p><p class="mt-1 text-2xl font-extrabold text-forest">1,5 tỷ VNĐ</p><p class="mt-2 text-xs leading-relaxed text-slate-600">40% công nghệ · 35% thị trường · 15% pháp lý · 10% dự phòng.</p></article>
+    <article class="rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm"><span class="rounded-full bg-amber-100 px-2.5 py-1 text-[10px] font-bold text-amber-800">Mô phỏng</span><p class="mt-3 text-xs font-semibold text-slate-500">Chi phí / Doanh thu</p><p class="mt-1 text-2xl font-extrabold text-forest">0,59%</p><p class="mt-2 text-xs leading-relaxed text-slate-600">890.000 ₫/ha trên doanh thu tham chiếu 150 triệu ₫/ha — đòn bẩy 16,9×.</p></article>
+    <article class="rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm"><span class="rounded-full bg-sky-100 px-2.5 py-1 text-[10px] font-bold text-sky-800">Kế hoạch</span><p class="mt-3 text-xs font-semibold text-slate-500">CAC kênh HTX</p><p class="mt-1 text-2xl font-extrabold text-forest">&lt; 120.000 ₫</p><p class="mt-2 text-xs leading-relaxed text-slate-600">Tiếp cận theo cụm hợp tác xã thay vì bán lẻ từng hộ.</p></article>
+    <article class="rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm"><span class="rounded-full bg-sky-100 px-2.5 py-1 text-[10px] font-bold text-sky-800">Kế hoạch</span><p class="mt-3 text-xs font-semibold text-slate-500">Biên gộp &amp; quy mô năm 1</p><p class="mt-1 text-2xl font-extrabold text-forest">65–75% · 5.000+</p><p class="mt-2 text-xs leading-relaxed text-slate-600">Biên mục tiêu của phần mềm &amp; dữ liệu sau giai đoạn thí điểm.</p></article>
+  </div>
+
+  <section id="investor-pestle" class="mt-16 scroll-mt-28">
+    <header class="max-w-3xl"><span class="rounded-full bg-emerald-100 px-3 py-1.5 text-xs font-bold text-emerald-900">Phần 1 · Thị trường</span><h2 class="mt-3 text-2xl font-extrabold text-forest sm:text-3xl">Phân tích môi trường vĩ mô PESTLE</h2><p class="mt-2 text-slate-600">Nhìn toàn cảnh sáu lực đẩy tại Việt Nam để thấy vì sao AgriPulse chọn nền tảng dữ liệu kết nối hợp tác xã thay vì tự bán bảo hiểm.</p></header>
+    <div class="mt-7 overflow-x-auto rounded-2xl border border-emerald-100">
+      <table class="w-full min-w-[920px] text-left text-sm">
+        <thead class="bg-[#133A2A] text-white"><tr><th class="p-4">Yếu tố</th><th class="p-4">Cơ hội</th><th class="p-4">Thách thức</th><th class="p-4">Lợi thế của AgriPulse</th></tr></thead>
+        <tbody class="divide-y divide-emerald-100 bg-white">
+          <tr><td class="p-4 font-bold text-forest">P · Chính trị &amp; Chính sách</td><td class="p-4 text-slate-600">Chuyển đổi số nông nghiệp, mã vùng trồng và tăng trưởng xanh.</td><td class="p-4 text-slate-600">Thí điểm bảo hiểm và carbon cần phối hợp liên ngành.</td><td class="p-4 text-slate-600">Bắt đầu bằng cảnh báo, nhật ký VietGAP và HTX; chuẩn bị hạ tầng đối soát bảo hiểm.</td></tr>
+          <tr><td class="p-4 font-bold text-forest">E · Kinh tế</td><td class="p-4 text-slate-600">Cây giá trị cao cho thấy phí 0,59% dễ chấp nhận.</td><td class="p-4 text-slate-600">Thu nhập hộ nông dân biến động theo mùa.</td><td class="p-4 text-slate-600">Phân phối qua HTX, giảm 15% phí và có gói cơ bản miễn phí để thử.</td></tr>
+          <tr><td class="p-4 font-bold text-forest">S · Xã hội</td><td class="p-4 text-slate-600">Zalo quen thuộc và nhu cầu nông sản sạch tăng.</td><td class="p-4 text-slate-600">Ngại thiết bị nặng, thao tác phức tạp hoặc gõ văn bản.</td><td class="p-4 text-slate-600">Ưu tiên giọng nói tiếng Việt, chữ lớn và Zalo OA.</td></tr>
+          <tr><td class="p-4 font-bold text-forest">T · Công nghệ</td><td class="p-4 text-slate-600">Sentinel-2, Open-Meteo, IoT và AI giọng nói hạ chi phí giám sát.</td><td class="p-4 text-slate-600">Low-4G và ảnh vệ tinh bị mây che lúc mưa.</td><td class="p-4 text-slate-600">Đa nguồn dữ liệu, lưu ngoại tuyến và công khai độ trễ cập nhật.</td></tr>
+          <tr><td class="p-4 font-bold text-forest">L · Pháp lý</td><td class="p-4 text-slate-600">Mã vùng, nhật ký canh tác và truy xuất trở thành điều kiện xuất khẩu.</td><td class="p-4 text-slate-600">Bảo hiểm là ngành có điều kiện; dữ liệu nông hộ cần bảo vệ.</td><td class="p-4 text-slate-600">AgriPulse là nền tảng công nghệ; đối tác bảo hiểm có giấy phép phát hành và chi trả.</td></tr>
+          <tr><td class="p-4 font-bold text-forest">E · Môi trường</td><td class="p-4 text-slate-600">Thời tiết cực đoan thúc đẩy cảnh báo và dòng giá trị tín chỉ xanh.</td><td class="p-4 text-slate-600">Ngưỡng chi trả không cân bằng có thể làm quỹ rủi ro mất cân đối.</td><td class="p-4 text-slate-600">Chuẩn hóa dữ liệu tiểu vùng và hiệu chỉnh ngưỡng định kỳ.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="investor-market" class="mt-16 scroll-mt-28">
+    <header class="max-w-3xl"><span class="rounded-full bg-amber-50 px-3 py-1.5 text-xs font-bold text-amber-800">Phân tích vi mô</span><h2 class="mt-3 text-2xl font-extrabold text-forest sm:text-3xl">Hai phân khúc khách hàng và khe hở thị trường</h2></header>
+    <div class="mt-7 grid gap-5 lg:grid-cols-2">
+      <article class="rounded-3xl border border-emerald-100 bg-sage p-6"><div class="flex items-center gap-3"><span class="grid h-11 w-11 place-items-center rounded-xl bg-emerald-700 text-white"><i data-lucide="home" class="h-5 w-5"></i></span><h3 class="text-xl font-extrabold text-forest">Nhà vườn B2C</h3></div><p class="mt-4 text-sm leading-relaxed text-slate-600">Trồng 1–5 ha sầu riêng, cà phê, hồ tiêu, lúa hoặc thanh long. Dùng Zalo thường xuyên, lo mưa trái mùa, chi phí thuốc cao và quy trình bảo hiểm truyền thống chậm.</p><p class="mt-4 rounded-xl border border-emerald-200 bg-white p-4 text-sm text-forest"><b>Điều thuyết phục:</b> phí 0,59% doanh thu đổi lấy bảo vệ 15 triệu ₫/ha, kèm hàng xóm và HTX xác nhận hiệu quả.</p></article>
+      <article class="rounded-3xl border border-amber-100 bg-amber-50 p-6"><div class="flex items-center gap-3"><span class="grid h-11 w-11 place-items-center rounded-xl bg-amber-600 text-white"><i data-lucide="users" class="h-5 w-5"></i></span><h3 class="text-xl font-extrabold text-forest">Hợp tác xã &amp; DN vùng trồng B2B</h3></div><p class="mt-4 text-sm leading-relaxed text-slate-600">Quản lý cụm 30–200+ ha, cần dữ liệu tập trung, nhật ký VietGAP thống nhất và mua bảo hiểm theo quy mô với chi phí tốt hơn.</p><p class="mt-4 rounded-xl border border-amber-200 bg-white p-4 text-sm text-forest"><b>Động cơ hợp tác:</b> giảm 15% phí, 1 trạm IoT tại tiểu vùng, tem QR và khả năng thưởng giá thu mua mô phỏng 5–8%.</p></article>
+    </div>
+    <div class="mt-6 overflow-x-auto rounded-2xl border border-emerald-100">
+      <table class="w-full min-w-[760px] text-left text-sm"><thead class="bg-sage text-forest"><tr><th class="p-4">Tiêu chí</th><th class="p-4">AgriPulse</th><th class="p-4">Bảo hiểm truyền thống</th><th class="p-4">App thời tiết / Zalo</th></tr></thead><tbody class="divide-y divide-emerald-100 bg-white"><tr><td class="p-4 font-bold text-forest">Cảnh báo sát vườn</td><td class="p-4 text-emerald-800">Có · 1–3 km</td><td class="p-4 text-slate-600">Không</td><td class="p-4 text-slate-600">Theo tỉnh/huyện</td></tr><tr><td class="p-4 font-bold text-forest">Thời gian chi trả</td><td class="p-4 text-emerald-800">Mục tiêu 48 giờ · Kế hoạch</td><td class="p-4 text-slate-600">30–90 ngày · 3–6 tháng</td><td class="p-4 text-slate-600">Không có</td></tr><tr><td class="p-4 font-bold text-forest">Trợ lý giọng nói</td><td class="p-4 text-emerald-800">Có tiếng Việt</td><td class="p-4 text-slate-600">Không</td><td class="p-4 text-slate-600">Không</td></tr><tr><td class="p-4 font-bold text-forest">Phác đồ VietGAP &amp; QR</td><td class="p-4 text-emerald-800">Có</td><td class="p-4 text-slate-600">Không</td><td class="p-4 text-slate-600">Kinh nghiệm truyền miệng</td></tr></tbody></table>
+    </div>
+  </section>
+
+  <section id="investor-revenue" class="mt-16 scroll-mt-28">
+    <header class="max-w-3xl"><span class="rounded-full bg-sky-100 px-3 py-1.5 text-xs font-bold text-sky-800">Phần 2 · Mô hình kinh doanh</span><h2 class="mt-3 text-2xl font-extrabold text-forest sm:text-3xl">Nền tảng số B2B2C &amp; doanh thu đa tầng</h2><p class="mt-2 text-slate-600">AgriPulse là hạ tầng dữ liệu và điều phối trải nghiệm, không giữ rủi ro tài chính hay phát hành hợp đồng bảo hiểm.</p></header>
+    <div class="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+      <article class="rounded-2xl border border-emerald-100 bg-sage p-5"><span class="text-[10px] font-bold text-emerald-800">Sẵn sàng trên demo</span><h3 class="mt-2 font-extrabold text-forest">Gói Cơ Bản</h3><p class="mt-1 text-lg font-extrabold text-emerald-800">0 ₫</p><p class="mt-2 text-xs leading-relaxed text-slate-600">Cảnh báo cơ bản và trợ lý giọng nói, không kèm bảo hiểm.</p></article>
+      <article class="rounded-2xl border-2 border-amber-300 bg-amber-50 p-5"><span class="text-[10px] font-bold text-amber-800">Đề xuất</span><h3 class="mt-2 font-extrabold text-forest">AgriPulse Pro</h3><p class="mt-1 text-lg font-extrabold text-emerald-800">890.000 ₫/ha/năm</p><p class="mt-2 text-xs leading-relaxed text-slate-600">Radar, bác sĩ AI, QR truy xuất và đối chiếu bảo hiểm mô phỏng.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-sage p-5"><span class="text-[10px] font-bold text-emerald-800">Đề xuất</span><h3 class="mt-2 font-extrabold text-forest">Gói HTX</h3><p class="mt-1 text-lg font-extrabold text-emerald-800">Giảm 15%</p><p class="mt-2 text-xs leading-relaxed text-slate-600">756.500 ₫/ha/năm, bảng điều hành tập trung và 1 trạm IoT.</p></article>
+      <article class="rounded-2xl border border-sky-100 bg-sky-50 p-5"><span class="text-[10px] font-bold text-sky-800">Kế hoạch</span><h3 class="mt-2 font-extrabold text-forest">Hoa hồng thu mua</h3><p class="mt-1 text-lg font-extrabold text-sky-800">Commission</p><p class="mt-2 text-xs leading-relaxed text-slate-600">Hoa hồng trên giao dịch nông sản có tem QR được xác nhận.</p></article>
+      <article class="rounded-2xl border border-sky-100 bg-sky-50 p-5"><span class="text-[10px] font-bold text-sky-800">Kế hoạch</span><h3 class="mt-2 font-extrabold text-forest">Tín chỉ carbon</h3><p class="mt-1 text-lg font-extrabold text-sky-800">375.000 ₫/ha/năm</p><p class="mt-2 text-xs leading-relaxed text-slate-600">Tham chiếu 1,5 tCO₂e/ha × 250.000 ₫ sau thẩm định.</p></article>
+    </div>
+  </section>
+
+  <section id="investor-bmc" class="mt-16 scroll-mt-28">
+    <header class="max-w-3xl"><span class="rounded-full bg-emerald-100 px-3 py-1.5 text-xs font-bold text-emerald-900">Business Model Canvas</span><h2 class="mt-3 text-2xl font-extrabold text-forest sm:text-3xl">Mô hình kinh doanh 9 khối</h2></header>
+    <div class="mt-7 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+      <article class="rounded-2xl border border-emerald-100 bg-sage p-5"><h3 class="text-base font-extrabold text-forest">1 · Đối tác chính</h3><p class="mt-2 text-sm text-slate-600">DN bảo hiểm có giấy phép, ngân hàng/ví điện tử, Sentinel-2, Open-Meteo, IoT, HTX, thu mua và đơn vị thẩm định carbon.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-sage p-5"><h3 class="text-base font-extrabold text-forest">2 · Hoạt động chính</h3><p class="mt-2 text-sm text-slate-600">Thu thập và kiểm chứng dữ liệu, vận hành cảnh báo 72h, trợ lý giọng nói, chuẩn hóa nhật ký QR và đàm phán hợp đồng tham số.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-sage p-5 lg:row-span-2"><h3 class="text-base font-extrabold text-forest">3 · Đề xuất giá trị</h3><p class="mt-2 text-sm leading-relaxed text-slate-600">Cảnh báo vi khí hậu 1–3 km bằng giọng nói tiếng Việt, bảo hiểm tham số mục tiêu 48 giờ, phác đồ VietGAP và tem truy xuất QR.</p><p class="mt-3 text-sm font-bold text-emerald-800">Mục tiêu: giảm rủi ro mất mùa và 28–30% chi phí thuốc BVTV.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-sage p-5"><h3 class="text-base font-extrabold text-forest">4 · Quan hệ khách hàng</h3><p class="mt-2 text-sm text-slate-600">Zalo OA 1 chạm, trợ lý AI 24/7, hỗ trợ HTX và đối soát dữ liệu chi trả minh bạch.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-sage p-5"><h3 class="text-base font-extrabold text-forest">5 · Phân khúc khách hàng</h3><p class="mt-2 text-sm text-slate-600">Nhà vườn trồng cây giá trị cao, hợp tác xã và doanh nghiệp thu mua/bảo hiểm.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-sage p-5"><h3 class="text-base font-extrabold text-forest">6 · Nguồn lực chính</h3><p class="mt-2 text-sm text-slate-600">PWA Low-4G, dữ liệu cảnh báo, nhật ký VietGAP, đội ngũ công nghệ/nông nghiệp và uy tín thí điểm.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-sage p-5"><h3 class="text-base font-extrabold text-forest">7 · Kênh phân phối</h3><p class="mt-2 text-sm text-slate-600">HTX, khuyến nông, Zalo OA/Mini App, web app và hội thảo đầu vụ.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-sage p-5"><h3 class="text-base font-extrabold text-forest">8 · Cơ cấu chi phí</h3><p class="mt-2 text-sm text-slate-600">Phần mềm, API/AI, nhân sự, pháp lý, trạm IoT, hỗ trợ hiện trường và CAC.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-sage p-5"><h3 class="text-base font-extrabold text-forest">9 · Dòng doanh thu</h3><p class="mt-2 text-sm text-slate-600">Freemium, thuê bao B2C, thuê bao B2B, hoa hồng thu mua và chia sẻ giá trị carbon.</p></article>
+    </div>
+  </section>
+
+  <section id="investor-evaluation" class="mt-16 scroll-mt-28">
+    <header class="max-w-3xl"><span class="rounded-full bg-amber-50 px-3 py-1.5 text-xs font-bold text-amber-800">Phần 3 · Thẩm định mô hình</span><h2 class="mt-3 text-2xl font-extrabold text-forest sm:text-3xl">Đánh giá mô hình theo 6 tiêu chí</h2></header>
+    <div class="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm"><div class="flex items-center justify-between"><h3 class="font-extrabold text-forest">Khả thi</h3><b class="text-xl text-emerald-800">4,0/5</b></div><p class="mt-3 text-sm text-slate-600">Đã có demo API, bản đồ, QR, giọng nói và mô phỏng chi trả. Cần ký kết đối tác bảo hiểm thật.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm"><div class="flex items-center justify-between"><h3 class="font-extrabold text-forest">Sinh lời</h3><b class="text-xl text-emerald-800">3,5/5</b></div><p class="mt-3 text-sm text-slate-600">Biên gộp mục tiêu 65–75%; cần kiểm chứng vòng bù hòa khi trạm IoT và nhân sự HTX phát sinh.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm"><div class="flex items-center justify-between"><h3 class="font-extrabold text-forest">Mong muốn</h3><b class="text-xl text-emerald-800">4,5/5</b></div><p class="mt-3 text-sm text-slate-600">Giải nỗi đau tài chính và phép phun thuốc. Cần hành vi trả tiền, không chỉ lời khen khảo sát.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm"><div class="flex items-center justify-between"><h3 class="font-extrabold text-forest">Bền vững</h3><b class="text-xl text-emerald-800">4,5/5</b></div><p class="mt-3 text-sm text-slate-600">Liên kết SDG 1, 2 và 13; cần nhiều vụ và đơn vị thẩm định để thương mại hóa carbon.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm"><div class="flex items-center justify-between"><h3 class="font-extrabold text-forest">Mở rộng</h3><b class="text-xl text-emerald-800">4,0/5</b></div><p class="mt-3 text-sm text-slate-600">Cấu hình đa vùng, đa cây và phân phối HTX; cần tự động hóa hỗ trợ để nhân sự không phình theo diện tích.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm"><div class="flex items-center justify-between"><h3 class="font-extrabold text-forest">Cạnh tranh</h3><b class="text-xl text-emerald-800">4,0/5</b></div><p class="mt-3 text-sm text-slate-600">Tổ hợp vi khí hậu, giọng nói, bảo hiểm và QR khó chép rời rạc; hào lũy dài hạn đến từ dữ liệu thực tế.</p></article>
+    </div>
+  </section>
+
+  <section id="investor-risks" class="mt-16 scroll-mt-28">
+    <header class="max-w-3xl"><span class="rounded-full bg-rose-100 px-3 py-1.5 text-xs font-bold text-rose-800">Quản trị rủi ro</span><h2 class="mt-3 text-2xl font-extrabold text-forest sm:text-3xl">Top 4 rủi ro triển khai</h2></header>
+    <div class="mt-7 overflow-x-auto rounded-2xl border border-emerald-100">
+      <table class="w-full min-w-[900px] text-left text-sm"><thead class="bg-[#133A2A] text-white"><tr><th class="p-4">Rủi ro</th><th class="p-4">Mức độ</th><th class="p-4">Giảm thiểu</th><th class="p-4">Chỉ số cảnh báo sớm</th></tr></thead><tbody class="divide-y divide-emerald-100 bg-white"><tr><td class="p-4 font-bold text-forest">Giấy phép bảo hiểm</td><td class="p-4"><span class="rounded-full bg-rose-100 px-2 py-1 text-xs font-bold text-rose-800">Rất cao</span></td><td class="p-4 text-slate-600">Chỉ định vị nền tảng dữ liệu; hợp đồng do DN bảo hiểm có giấy phép phát hành.</td><td class="p-4 text-slate-600">Tài liệu chưa rà soát và tỷ lệ hiểu sai vai trò.</td></tr><tr><td class="p-4 font-bold text-forest">Rủi ro cơ sở</td><td class="p-4"><span class="rounded-full bg-amber-100 px-2 py-1 text-xs font-bold text-amber-800">Cao</span></td><td class="p-4 text-slate-600">Ô lưới 1–3 km, trạm tại HTX, đối chiếu nhiều nguồn và ghi nguồn kích hoạt trong hợp đồng.</td><td class="p-4 text-slate-600">Độ lệch dữ liệu và phản hồi “Đúng thực tế vườn”.</td></tr><tr><td class="p-4 font-bold text-forest">Độ chính xác &amp; vùng sâu</td><td class="p-4"><span class="rounded-full bg-amber-100 px-2 py-1 text-xs font-bold text-amber-800">Cao</span></td><td class="p-4 text-slate-600">Dự báo giờ, cảm biến mặt đất, Low-4G và bộ nhớ cục bộ.</td><td class="p-4 text-slate-600">Lỗi tải API, độ trễ và tỷ lệ phiên mạng yếu.</td></tr><tr><td class="p-4 font-bold text-forest">Thói quen &amp; vốn IoT</td><td class="p-4"><span class="rounded-full bg-sky-100 px-2 py-1 text-xs font-bold text-sky-800">Trung bình–Cao</span></td><td class="p-4 text-slate-600">Zalo OA, giọng nói và chỉ lắp trạm miễn phí cho HTX đạt quy mô cam kết.</td><td class="p-4 text-slate-600">Tỷ lệ quay lại 14 ngày và chi phí phần cứng/ha.</td></tr></tbody></table>
+    </div>
+  </section>
+
+  <section id="investor-roadmap" class="mt-16 scroll-mt-28">
+    <header class="max-w-3xl"><span class="rounded-full bg-emerald-100 px-3 py-1.5 text-xs font-bold text-emerald-900">Phần 4 · MVP 1.0</span><h2 class="mt-3 text-2xl font-extrabold text-forest sm:text-3xl">Roadmap kiểm chứng thị trường</h2><p class="mt-2 text-slate-600">Giả định cần kiểm chứng đầu tiên: nhà vườn và HTX hiểu, tin cơ chế tham số và sẵn sàng chi 890.000 ₫/ha/năm.</p></header>
+    <div class="mt-7 grid gap-4 md:grid-cols-4">
+      <article class="rounded-2xl border border-amber-200 bg-amber-50 p-5"><span class="grid h-9 w-9 place-items-center rounded-full bg-amber-500 font-extrabold text-[#133A2A]">1</span><h3 class="mt-4 font-extrabold text-forest">Thí điểm</h3><p class="mt-2 text-sm text-slate-600">30–50 hộ, sau đó mở đủ 100 vườn đầu tiên tại Krông Pắc.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-sage p-5"><span class="grid h-9 w-9 place-items-center rounded-full bg-emerald-700 font-extrabold text-white">2</span><h3 class="mt-4 font-extrabold text-forest">Hợp tác xã</h3><p class="mt-2 text-sm text-slate-600">Mở tiểu vùng, lắp trạm đối chiếu và bảng điều hành chung.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-sage p-5"><span class="grid h-9 w-9 place-items-center rounded-full bg-emerald-700 font-extrabold text-white">3</span><h3 class="mt-4 font-extrabold text-forest">Hợp đồng thật</h3><p class="mt-2 text-sm text-slate-600">Ký DN bảo hiểm có giấy phép, kết nối ví/ngân hàng và chi trả 48h.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-sage p-5"><span class="grid h-9 w-9 place-items-center rounded-full bg-emerald-700 font-extrabold text-white">4</span><h3 class="mt-4 font-extrabold text-forest">Thị trường xanh</h3><p class="mt-2 text-sm text-slate-600">Tem QR, thu mua, carbon, mở rộng cây trồng và mục tiêu 5.000+ hộ.</p></article>
+    </div>
+    <div class="mt-6 rounded-2xl border border-emerald-100 bg-sage p-5">
+      <h3 class="font-extrabold text-forest">Tiêu chí Go / No-Go sau 4 tuần</h3>
+      <div class="mt-4 grid gap-3 sm:grid-cols-3"><p class="rounded-xl bg-white p-4 text-sm text-slate-600"><b class="text-forest">Đạt tối thiểu 30 hộ</b><br>Hoàn tất demo và gửi phản hồi.</p><p class="rounded-xl bg-white p-4 text-sm text-slate-600"><b class="text-forest">≥ 40% đánh giá sát thực tế</b><br>Cảnh báo 1–3 km tốt hơn ứng dụng hiện dùng.</p><p class="rounded-xl bg-white p-4 text-sm text-slate-600"><b class="text-forest">≥ 20% giữ suất gói</b><br>890.000 ₫/ha hoặc xác nhận qua HTX.</p></div>
+    </div>
+  </section>
+
+  <section id="investor-funding" class="mt-16 scroll-mt-28">
+    <header class="max-w-3xl"><span class="rounded-full bg-sky-100 px-3 py-1.5 text-xs font-bold text-sky-800">Phần 5 · Seed Round</span><h2 class="mt-3 text-2xl font-extrabold text-forest sm:text-3xl">Sử dụng 1,5 tỷ VNĐ</h2></header>
+    <div class="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <article class="rounded-2xl border border-emerald-100 bg-white p-5"><i data-lucide="cpu" class="h-5 w-5 text-emerald-700"></i><p class="mt-3 text-xs font-bold text-slate-500">40% · 600 triệu</p><h3 class="mt-1 font-extrabold text-forest">Công nghệ &amp; IoT</h3><p class="mt-2 text-sm text-slate-600">PWA/Zalo, đối soát đa nguồn, giọng nói và trạm tiểu vùng.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-white p-5"><i data-lucide="users" class="h-5 w-5 text-emerald-700"></i><p class="mt-3 text-xs font-bold text-slate-500">35% · 525 triệu</p><h3 class="mt-1 font-extrabold text-forest">Thị trường &amp; HTX</h3><p class="mt-2 text-sm text-slate-600">Khảo sát thực địa, hội thảo đầu vụ, mạng lưới HTX và CAC.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-white p-5"><i data-lucide="scale" class="h-5 w-5 text-emerald-700"></i><p class="mt-3 text-xs font-bold text-slate-500">15% · 225 triệu</p><h3 class="mt-1 font-extrabold text-forest">Bảo hiểm &amp; pháp lý</h3><p class="mt-2 text-sm text-slate-600">Điều khoản, dữ liệu cá nhân, khiếu nại và hợp tác DN bảo hiểm.</p></article>
+      <article class="rounded-2xl border border-emerald-100 bg-white p-5"><i data-lucide="shield-plus" class="h-5 w-5 text-emerald-700"></i><p class="mt-3 text-xs font-bold text-slate-500">10% · 150 triệu</p><h3 class="mt-1 font-extrabold text-forest">Dự phòng vận hành</h3><p class="mt-2 text-sm text-slate-600">Biến động chi phí hiện trường, bảo trì cảm biến và hạ tầng API.</p></article>
+    </div>
+  </section>
+
+  <section class="mt-16 rounded-3xl bg-[#133A2A] p-6 text-white shadow-xl sm:p-8">
+    <div class="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
+      <div><span class="text-xs font-bold uppercase tracking-wide text-emerald-200">CTA cuối hồ sơ</span><h2 class="mt-3 text-2xl font-extrabold text-white sm:text-3xl">Đừng chỉ nghe chúng tôi kể — hãy tự kéo thanh trượt mưa trên dữ liệu thật</h2><p class="mt-3 max-w-3xl text-sm leading-relaxed text-white/75">Quét Radar Krông Pắc, đặt câu hỏi bằng giọng nói và thử kịch bản mưa 80 mm/24 giờ để xem biên nhận đối soát tự động trong dưới 90 giây.</p></div>
+      <div class="flex flex-col gap-3"><button type="button" onclick="navigateTo('radar')" class="rounded-xl bg-amber-500 px-5 py-3 text-sm font-bold text-[#133A2A] hover:bg-amber-400">1. Mở Radar Krông Pắc</button><button type="button" onclick="navigateTo('voice-ai')" class="rounded-xl border border-white/30 px-5 py-3 text-sm font-bold text-white hover:bg-white/10">2. Thử Giọng nói AI</button><button type="button" onclick="navigateTo('insurance')" class="rounded-xl border border-emerald-300/60 px-5 py-3 text-sm font-bold text-emerald-100 hover:bg-emerald-400/10">3. Mô phỏng Bảo hiểm 48h</button></div>
+    </div>
+  </section>
+  <p class="mt-6 text-xs leading-relaxed text-slate-500"><b>Disclaimer:</b> AgriPulse là nền tảng dữ liệu &amp; công nghệ hỗ trợ canh tác, không trực tiếp phát hành hoặc bán bảo hiểm. Các con số tài chính, KPI thí điểm, tỷ lệ giảm chi phí, mức thưởng thu mua và doanh thu tín chỉ carbon gắn nhãn Mô phỏng hoặc Kế hoạch là giả định minh họa, không phải báo cáo tài chính đã kiểm toán hay cam kết lợi nhuận.</p>
+</div>
+</section>
+
 <section id="pilot" data-page="pilot" class="hidden py-20 bg-emerald-950 text-white">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-10 items-start">
 <div><div data-page-hero="pilot" class="page-hero-mount"></div>
@@ -2371,8 +3327,8 @@ icons();
 
 <footer class="bg-[#133A2A] border-t border-white/10 text-white text-sm">
 <div class="mx-auto grid max-w-7xl gap-8 px-4 pb-32 pt-10 sm:px-6 md:grid-cols-2 md:pb-10 lg:grid-cols-4">
-  <div><div class="flex items-center gap-2"><i data-lucide="sprout" class="h-6 w-6 text-amber-300"></i><b class="text-lg">AgriPulse — Nhóm 2</b></div><p class="mt-3 text-sm leading-relaxed text-white/75">Công nghệ đồng hành cùng mùa vụ Việt: dữ liệu dễ hiểu, canh tác chủ động và bảo vệ minh bạch.</p><button type="button" onclick="openInvestorDrawer()" class="mt-4 inline-flex items-center gap-2 rounded-full border border-white/25 px-3 py-2 text-xs font-semibold text-white/80 transition hover:border-amber-300 hover:text-white"><i data-lucide="briefcase-business" class="h-4 w-4"></i> Góc Nhà đầu tư</button></div>
-  <div><h3 class="font-bold text-white">Khám phá</h3><div class="mt-3 grid gap-2 text-white/75"><a href="#home" class="hover:text-white">Trang chủ</a><a href="#radar" class="hover:text-white">Radar vi khí hậu</a><a href="#traceability" class="hover:text-white">Truy xuất &amp; Thu mua</a><a href="#guide" class="hover:text-white">Cẩm nang &amp; Minh bạch</a><a href="#insurance" class="hover:text-white">Bảo hiểm</a></div></div>
+  <div><div class="flex items-center gap-2"><i data-lucide="sprout" class="h-6 w-6 text-amber-300"></i><b class="text-lg">AgriPulse — Nhóm 2</b></div><p class="mt-3 text-sm leading-relaxed text-white/75">Công nghệ đồng hành cùng mùa vụ Việt: dữ liệu dễ hiểu, canh tác chủ động và bảo vệ minh bạch.</p><button type="button" onclick="navigateTo('investor-dossier')" class="mt-4 inline-flex items-center gap-2 rounded-full border border-white/25 px-3 py-2 text-xs font-semibold text-white/80 transition hover:border-amber-300 hover:text-white"><i data-lucide="briefcase-business" class="h-4 w-4"></i> Hồ sơ Gọi vốn</button></div>
+  <div><h3 class="font-bold text-white">Khám phá</h3><div class="mt-3 grid gap-2 text-white/75"><a href="#home" class="hover:text-white">Trang chủ</a><a href="#radar" class="hover:text-white">Radar vi khí hậu</a><a href="#traceability" class="hover:text-white">Truy xuất &amp; Thu mua</a><a href="#guide" class="hover:text-white">Cẩm nang &amp; Minh bạch</a><a href="#investor-dossier" class="hover:text-white">Hồ sơ Gọi vốn</a><a href="#insurance" class="hover:text-white">Bảo hiểm</a></div></div>
   <div><h3 class="font-bold text-white">Dịch vụ nhà vườn</h3><div class="mt-3 grid gap-2 text-white/75"><a href="#voice-ai" class="hover:text-white">Trợ lý giọng nói</a><a href="#pest-ai" class="hover:text-white">Bác sĩ cây trồng</a><a href="#carbon-ledger" class="hover:text-white">Tín chỉ carbon</a><a href="#pilot" class="hover:text-white">Đăng ký thí điểm</a></div></div>
   <div><h3 class="font-bold text-white">Kết nối chương trình thí điểm</h3><p class="mt-3 text-white/75">Đường dây hỗ trợ nhà vườn</p><a href="tel:1900636288" class="mt-1 inline-block text-xl font-extrabold text-amber-300">1900 636 288</a><button type="button" onclick="navigateTo('pilot');document.getElementById('pilotList').click()" class="mt-4 block rounded-xl border border-white/30 px-4 py-2.5 font-semibold text-white hover:bg-white/10">Xem danh sách đăng ký demo</button></div>
 </div><div class="border-t border-white/15 py-4 text-center text-xs text-white/60">© 2026 AgriPulse — Thông tin mô phỏng; quyền lợi áp dụng theo hợp đồng phát hành.</div></footer>
@@ -2386,6 +3342,7 @@ const say=t=>typeof speakVietnamese==='function'?speakVietnamese(t,{rate:(window
 window.openModal=h=>{$('apModalBody').innerHTML=h;const m=$('apModal');m.classList.remove('hidden');m.classList.add('flex');icons();};
 window.closeModal=()=>{const m=$('apModal');m.classList.add('hidden');m.classList.remove('flex');m.querySelector(':scope > div').classList.remove('max-w-3xl');};
 window.openInvestorDrawer=()=>{
+  if(typeof navigateTo==='function'){navigateTo('investor-dossier');return}
   const allocation=[['Công nghệ & IoT',40,'bg-emerald-700'],['Thị trường & HTX',35,'bg-emerald-500'],['Bảo hiểm & Pháp lý',15,'bg-amber-500'],['Dự phòng',10,'bg-amber-300']];
   const metrics=[['Mục tiêu Seed Round','1,5 tỷ VNĐ','wallet'],['CAC kênh HTX','Dưới 120.000đ/hộ','users'],['Biên lợi nhuận gộp mục tiêu','65–75%','chart-no-axes-combined'],['Mục tiêu năm 1','5.000+ nông hộ','sprout']];
   openModal(`<div class="mx-auto max-w-2xl">
